@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300">
+  <title>Tela de título de Genival da Hora: lua crescente e estrelas sobre montanhas azuis em uma noite de cristal</title>
+  <rect width="1000" height="300" fill="#0a0f2c"/>
+  <g fill="#f2f0ea">
+    <rect x="60" y="40" width="4" height="4"/>
+    <rect x="180" y="95" width="3" height="3"/>
+    <rect x="320" y="30" width="4" height="4"/>
+    <rect x="470" y="55" width="3" height="3"/>
+    <rect x="640" y="25" width="4" height="4"/>
+    <rect x="760" y="70" width="3" height="3"/>
+    <rect x="110" y="150" width="3" height="3"/>
+    <rect x="220" y="185" width="4" height="4"/>
+    <rect x="870" y="50" width="4" height="4"/>
+    <rect x="950" y="140" width="3" height="3"/>
+  </g>
+  <circle cx="950" cy="50" r="40" fill="#f2f0ea"/>
+  <circle cx="965" cy="40" r="40" fill="#0a0f2c"/>
+  <polygon points="0,300 0,220 90,180 170,225 260,195 360,235 470,200 580,240 680,205 790,230 880,185 960,215 1000,200 1000,300" fill="#6f7bd1"/>
+  <polygon points="0,300 0,250 120,215 230,260 340,210 450,285 560,235 660,265 770,212 880,260 1000,235 1000,300" fill="#26348f"/>
+  <text x="500" y="130" font-family="'Courier New', Courier, monospace" font-size="64" font-weight="bold" fill="#f5c542" text-anchor="middle">GENIVAL DA HORA</text>
+  <text x="500" y="172" font-family="'Courier New', Courier, monospace" font-size="22" font-weight="bold" fill="#f2f0ea" text-anchor="middle">Estudante de Ciência da Computação · CESAR School</text>
+</svg>

@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# Genival da Hora
+<img src="assets/banner.svg" width="100%" alt="Banner de Genival da Hora, estudante de Ciência da Computação, com céu noturno, lua e montanhas">
 
 Saudações, viajante! Sou Genival da Hora. Minha jornada na Ciência da Computação começa na CESAR School.
 
