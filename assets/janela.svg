@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="200" viewBox="0 0 1000 200" shape-rendering="crispEdges">
+  <title>Janela de menu: Sou Genival, aprendiz de programação. Role a página e siga a minha jornada.</title>
+  <defs>
+    <linearGradient id="janela" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#26348f"/>
+      <stop offset="1" stop-color="#0a0f2c"/>
+    </linearGradient>
+  </defs>
+  <rect x="28" y="42" width="960" height="150" rx="10" fill="#0a0f2c" opacity=".6"/>
+  <rect x="20" y="34" width="960" height="150" rx="10" fill="url(#janela)" stroke="#f2f0ea" stroke-width="4"/>
+  <rect x="28" y="42" width="944" height="134" rx="6" fill="none" stroke="#6f7bd1" stroke-width="2"/>
+  <rect x="460" y="20" width="80" height="28" rx="4" fill="#0a0f2c" stroke="#f2f0ea" stroke-width="2"/>
+  <text x="500" y="40" font-family="'Courier New', Courier, monospace" font-size="16" font-weight="bold" fill="#f5c542" text-anchor="middle">MENU</text>
+  <polygon points="85,82 85,98 99,90" fill="#f5c542"/>
+  <line x1="341" y1="72" x2="341" y2="152" stroke="#6f7bd1" stroke-width="2"/>
+  <g font-family="'Courier New', Courier, monospace" font-size="24" font-weight="bold">
+    <text x="113" y="97" fill="#f2f0ea">Nova aventura</text>
+    <text x="113" y="141" fill="#6f7bd1">Carregar save</text>
+    <text x="382" y="97" fill="#f2f0ea">Sou Genival, aprendiz de programação.</text>
+    <text x="382" y="141" fill="#f2f0ea">Role a página e siga a minha jornada.</text>
+  </g>
+</svg>
