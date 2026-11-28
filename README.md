@@ -19,6 +19,8 @@ Saudações, viajante! Sou Genival da Hora. Minha jornada na Ciência da Computa
 
 ## Sobre mim
 
+<img src="assets/heroi.svg" width="120" align="right" alt="Herói de Genival da Hora: mago em pixel art com chapéu azul estrelado e cajado de cristal">
+
 Minha jornada na programação começou no curso técnico do SENAI em Areias, onde aprendi lógica com Portugol. Depois explorei Python e desenvolvimento web com HTML, CSS e JavaScript. Hoje curso Ciência da Computação na CESAR School e uso Arduino nos projetos da faculdade. Amo jogos eletrônicos. A arte, a música e as animações de jogos como Zelda e Final Fantasy me inspiram.
 
 <a name="aprendendo"></a>
