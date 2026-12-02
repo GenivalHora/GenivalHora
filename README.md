@@ -35,13 +35,7 @@ Saudações, viajante! Sou Genival da Hora. Minha jornada na Ciência da Computa
 
 ## Tecnologias
 
-<div align="center">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white" alt="CSS3">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino">
-</div>
+<img src="assets/inventario.svg" width="100%" alt="Inventário de tecnologias. Equipados: HTML5 (estrutura), CSS3 (estilo) e Python (lógica). Treinando: JavaScript (interação) e Arduino (hardware). Habilidades passivas: trabalho em equipe e troca de ideias.">
 
 <a name="extras"></a>
 
