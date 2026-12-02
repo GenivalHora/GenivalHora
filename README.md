@@ -35,6 +35,31 @@ Saudações, viajante! Sou Genival da Hora. Minha jornada na Ciência da Computa
 
 <img src="assets/inventario.svg" width="100%" alt="Inventário de tecnologias. Equipados: HTML5 (estrutura), CSS3 (estilo) e Python (lógica). Treinando: JavaScript (interação) e Arduino (hardware). Habilidades passivas: trabalho em equipe e troca de ideias.">
 
+### 🧰 Bolsa de ferramentas
+
+#### 🗺️ Mesa de mapas — planejar e desenhar
+
+<img src="https://img.shields.io/badge/Miro-050038?style=flat&logo=miro&logoColor=white" alt="Miro">
+<img src="https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white" alt="Figma">
+<img src="https://img.shields.io/badge/Canva-00C4CC?style=flat" alt="Canva">
+<img src="https://img.shields.io/badge/Linear-5E6AD2?style=flat&logo=linear&logoColor=white" alt="Linear">
+
+#### 📜 Pergaminhos — anotar e documentar
+
+<img src="https://img.shields.io/badge/Notion-000000?style=flat&logo=notion&logoColor=white" alt="Notion">
+<img src="https://img.shields.io/badge/Obsidian-7C3AED?style=flat&logo=obsidian&logoColor=white" alt="Obsidian">
+<img src="https://img.shields.io/badge/Markdown-000000?style=flat&logo=markdown&logoColor=white" alt="Markdown">
+
+#### 🕊️ Mensageiros — conversar com a equipe
+
+<img src="https://img.shields.io/badge/Zoom-0B5CFF?style=flat&logo=zoom&logoColor=white" alt="Zoom">
+<img src="https://img.shields.io/badge/Slack-4A154B?style=flat" alt="Slack">
+
+#### ⚒️ Forja — escrever e guardar código
+
+<img src="https://img.shields.io/badge/Visual%20Studio%20Code-007ACC?style=flat" alt="Visual Studio Code">
+<img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git">
+<img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub">
 <a name="extras"></a>
 
 ## Extras
