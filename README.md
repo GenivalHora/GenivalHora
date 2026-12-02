@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="Banner de Genival da Hora, estudante de Ciência da Computação, com céu noturno, lua e montanhas">
+<img src="assets/banner.svg" width="100%" alt="Banner de Genival da Hora, estudante de Ciências da Computação, com céu noturno, lua e montanhas">
 
 <a href="#sobre"><img src="assets/janela.svg" width="100%" alt="Janela de menu: Sou Genival, aprendiz de programação. Role a página e siga a minha jornada."></a>
 
@@ -25,9 +25,7 @@ Saudações, viajante! Sou Genival da Hora. Minha jornada na Ciência da Computa
 
 ## Aprendendo agora
 
-- Python — treino lógica de programação.
-- HTML, CSS e JavaScript — **exploro como as páginas da web ganham forma e interatividade.**
-- Arduino — testo ideias nos projetos da faculdade.
+<img src="assets/missoes.svg" width="100%" alt="Diário de missões. Ativas: Python, treinar lógica de programação; HTML, CSS e JavaScript, dar forma e vida às páginas; Arduino, testar ideias nos projetos da faculdade. Concluída: SENAI, concluir o curso técnico.">
 
 > Cada tentativa me ensina algo que levo para a próxima fase.
 

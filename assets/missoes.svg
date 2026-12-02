@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260" shape-rendering="crispEdges">
+  <title>Diário de missões de Genival. Ativas: Python, treinar lógica de programação; HTML, CSS e JavaScript, dar forma e vida às páginas; Arduino, testar ideias nos projetos da faculdade. Concluída: SENAI, concluir o curso técnico.</title>
+  <style>
+    .ativa { animation: pulsa 2s ease-in-out infinite; }
+    @keyframes pulsa { 0%, 100% { opacity: 1; } 50% { opacity: .35; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <defs>
+    <linearGradient id="janela" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#26348f"/>
+      <stop offset="1" stop-color="#0a0f2c"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Janela -->
+  <rect x="28" y="42" width="960" height="210" rx="10" fill="#0a0f2c" opacity=".6"/>
+  <rect x="20" y="34" width="960" height="210" rx="10" fill="url(#janela)" stroke="#f2f0ea" stroke-width="4"/>
+  <rect x="28" y="42" width="944" height="194" rx="6" fill="none" stroke="#6f7bd1" stroke-width="2"/>
+  <rect x="446" y="20" width="108" height="28" rx="4" fill="#0a0f2c" stroke="#f2f0ea" stroke-width="2"/>
+  <text x="500" y="40" font-family="'Courier New', Courier, monospace" font-size="16" font-weight="bold" fill="#f5c542" text-anchor="middle">MISSÕES</text>
+
+  <!-- Marcadores: losangos de cristal (ativas) e um visto dourado (concluída) -->
+  <polygon class="ativa" points="70,74 77,81 70,88 63,81" fill="#5ce1e6"/>
+  <polygon class="ativa" style="animation-delay: .6s" points="70,112 77,119 70,126 63,119" fill="#5ce1e6"/>
+  <polygon class="ativa" style="animation-delay: 1.2s" points="70,150 77,157 70,164 63,157" fill="#5ce1e6"/>
+  <polyline points="62,210 68,216 79,203" fill="none" stroke="#f5c542" stroke-width="3"/>
+
+  <!-- Textos das missões -->
+  <g font-family="'Courier New', Courier, monospace" font-size="20" fill="#f2f0ea">
+    <text x="92" y="88">Python — treinar lógica de programação</text>
+    <text x="92" y="126">HTML, CSS e JavaScript — dar forma e vida às páginas</text>
+    <text x="92" y="164">Arduino — testar ideias nos projetos da faculdade</text>
+    <text x="92" y="216">SENAI — concluir o curso técnico</text>
+  </g>
+
+  <!-- Estado de cada missão, escrito (não só pela cor) -->
+  <g font-family="'Courier New', Courier, monospace" font-size="14" font-weight="bold" text-anchor="end">
+    <text x="950" y="87" fill="#5ce1e6">ATIVA</text>
+    <text x="950" y="125" fill="#5ce1e6">ATIVA</text>
+    <text x="950" y="163" fill="#5ce1e6">ATIVA</text>
+    <text x="950" y="215" fill="#f5c542">CONCLUÍDA</text>
+  </g>
+
+  <!-- Linha que separa as ativas da concluída -->
+  <line x1="60" y1="186" x2="940" y2="186" stroke="#6f7bd1" stroke-width="2"/>
+</svg>
