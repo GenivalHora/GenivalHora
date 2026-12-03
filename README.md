@@ -21,6 +21,8 @@ Saudações, viajante! Sou Genival da Hora. Minha jornada na Ciência da Computa
 
 <img src="assets/sobre.svg" width="100%" alt="Caixa de diálogo com o retrato do meu herói mago. Genival diz: Saudações, viajante! Eu sou o Genival. Minha jornada começou no técnico do SENAI, em Areias, onde aprendi lógica com Portugol. Depois explorei Python, HTML, CSS e JavaScript. Hoje estudo Ciência da Computação na CESAR School e testo ideias com Arduino nos projetos da faculdade. A arte e a música de Zelda e Final Fantasy me inspiram. Bora trocar ideia? Gosto de trabalhar em equipe!">
 
+<img src="assets/ficha.svg" width="100%" alt="Ficha de personagem. Nome: Genival da Hora. Classe: Aprendiz de Código. Guilda: CESAR School. Período: 1º. Origem: técnico do SENAI, em Areias. Ponto forte: trabalho em equipe. Inspiração: Zelda & Final Fantasy.">
+
 <a name="aprendendo"></a>
 
 ## Aprendendo agora
@@ -60,6 +62,7 @@ Saudações, viajante! Sou Genival da Hora. Minha jornada na Ciência da Computa
 <img src="https://img.shields.io/badge/Visual%20Studio%20Code-007ACC?style=flat" alt="Visual Studio Code">
 <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git">
 <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub">
+
 <a name="extras"></a>
 
 ## Extras
