@@ -6,7 +6,7 @@
 
 <a href="#sobre"><img src="assets/janela.svg" width="100%" alt="Janela de menu: Sou Genival, aprendiz de programação. Role a página e siga a minha jornada."></a>
 
-Saudações, viajante! Sou Genival da Hora. Minha jornada na Ciência da Computação começa na CESAR School.
+Saudações, viajante! Sou Genival da Hora. Minha jornada na Ciências da Computação começa na CESAR School.
 
 <a href="#sobre"><kbd>▶ SOBRE MIM</kbd></a>&nbsp;
 <a href="#aprendendo"><kbd>APRENDENDO</kbd></a>&nbsp;
@@ -97,4 +97,4 @@ Saudações, viajante! Sou Genival da Hora. Minha jornada na Ciência da Computa
   - 🎮 **Jornada Pokémon:** zerei vários jogos da série, do Game Boy ao 3DS: todos os que tive a oportunidade de jogar.
 </details>
 
-<div align="right"><a href="#topo">▲ voltar ao topo</a></div>
+<a href="#topo"><img src="assets/fim.svg" width="100%" alt="Tela final: Obrigado por jogar! Continuar? Clique para voltar ao topo."></a>
