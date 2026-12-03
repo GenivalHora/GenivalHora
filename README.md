@@ -37,33 +37,33 @@ Saudações, viajante! Sou Genival da Hora. Minha jornada na Ciências da Comput
 
 <img src="assets/inventario.svg" width="100%" alt="Inventário de tecnologias. Equipados: HTML5 (estrutura), CSS3 (estilo) e Python (lógica). Treinando: JavaScript (interação) e Arduino (hardware). Habilidades passivas: trabalho em equipe e troca de ideias.">
 
-### 🧰 Bolsa de ferramentas
+## Habilidades
 
-#### 🗺️ Mesa de mapas — planejar e desenhar
+### Linguagens de Programação ⌨️
 
-<img src="https://img.shields.io/badge/Miro-050038?style=flat&logo=miro&logoColor=white" alt="Miro">
-<img src="https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white" alt="Figma">
-<img src="https://img.shields.io/badge/Canva-00C4CC?style=flat" alt="Canva">
-<img src="https://img.shields.io/badge/Linear-5E6AD2?style=flat&logo=linear&logoColor=white" alt="Linear">
+[![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff)](#)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000)](#)
 
-#### 📜 Pergaminhos — anotar e documentar
+### Web Development 🌐
 
-<img src="https://img.shields.io/badge/Notion-000000?style=flat&logo=notion&logoColor=white" alt="Notion">
-<img src="https://img.shields.io/badge/Obsidian-7C3AED?style=flat&logo=obsidian&logoColor=white" alt="Obsidian">
-<img src="https://img.shields.io/badge/Markdown-000000?style=flat&logo=markdown&logoColor=white" alt="Markdown">
+[![HTML](https://img.shields.io/badge/HTML-%23E34F26.svg?logo=html5&logoColor=white)](#)
+[![CSS](https://img.shields.io/badge/CSS-639?logo=css&logoColor=fff)](#)
 
-#### 🕊️ Mensageiros — conversar com a equipe
+### Ferramentas 🛠️
 
-<img src="https://img.shields.io/badge/Zoom-0B5CFF?style=flat&logo=zoom&logoColor=white" alt="Zoom">
-<img src="https://img.shields.io/badge/Slack-4A154B?style=flat" alt="Slack">
-
-#### ⚒️ Forja — escrever e guardar código
-
-<img src="https://img.shields.io/badge/Visual%20Studio%20Code-007ACC?style=flat" alt="Visual Studio Code">
-<img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git">
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub">
-
-<a name="extras"></a>
+[![Zoom](https://img.shields.io/badge/Zoom-2D8CFF?logo=zoom&logoColor=white)](#)
+[![Miro](https://img.shields.io/badge/Miro-050038?logo=miro&logoColor=fff)](#)
+[![Linear](https://img.shields.io/badge/Linear-5E6AD2?logo=linear&logoColor=fff)](#)
+[![Figma](https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=white)](#)
+[![Canva](https://custom-icon-badges.demolab.com/badge/Canva-%2300C4CC.svg?&logo=canva&logoColor=white)](#)
+[![Notion](https://img.shields.io/badge/Notion-000?logo=notion&logoColor=fff)](#)
+[![Obsidian](https://img.shields.io/badge/Obsidian-%23483699.svg?&logo=obsidian&logoColor=white)](#)
+[![Slack](https://custom-icon-badges.demolab.com/badge/Slack-4A154B?logo=slack&logoColor=fff)](#)
+[![Markdown](https://img.shields.io/badge/Markdown-%23000000.svg?logo=markdown&logoColor=white)](#)
+[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white)](#)
+[![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=fff)](#)
+[![Visual Studio Code](https://custom-icon-badges.demolab.com/badge/Visual%20Studio%20Code-0078d7.svg?logo=visualstudiocode&logoColor=white)](#)
+[![Arduino](https://img.shields.io/badge/Arduino-008184.svg?logo=arduino)](#)
 
 ## Extras
 
