@@ -73,7 +73,6 @@ Saudações, viajante! Sou Genival da Hora. Minha jornada na Ciências da Comput
 
   Trabalho bem em equipe e gosto de trocar ideias com a turma. Se quiser conversar sobre programação, jogos ou um projeto em grupo, me chama!
 
-  <a href="https://github.com/GenivalHora"><img src="https://img.shields.io/badge/GitHub-GenivalHora-181717?style=for-the-badge&logo=github&logoColor=white" alt="Perfil de Genival da Hora no GitHub"></a>
   <a href="https://www.linkedin.com/in/genival-hora"><img src="https://img.shields.io/badge/LinkedIn-genival--hora-0A66C2?style=for-the-badge" alt="Perfil de Genival da Hora no LinkedIn"></a>
 </details>
 
