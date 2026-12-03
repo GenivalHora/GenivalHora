@@ -2,11 +2,11 @@
 
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="Banner de Genival da Hora, estudante de Ciências da Computação, com céu noturno, lua e montanhas">
+<img src="assets/banner.svg" width="100%" alt="Banner de Genival da Hora, estudante de Ciência da Computação, com céu noturno, lua e montanhas">
 
 <a href="#sobre"><img src="assets/janela.svg" width="100%" alt="Janela de menu: Sou Genival, aprendiz de programação. Role a página e siga a minha jornada."></a>
 
-Saudações, viajante! Sou Genival da Hora. Minha jornada na Ciências da Computação começa na CESAR School.
+Saudações, viajante! Sou Genival da Hora. Minha jornada na Ciência da Computação começa na CESAR School.
 
 <a href="#sobre"><kbd>▶ SOBRE MIM</kbd></a>&nbsp;
 <a href="#aprendendo"><kbd>APRENDENDO</kbd></a>&nbsp;

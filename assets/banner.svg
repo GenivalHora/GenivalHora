@@ -31,7 +31,7 @@
   <polygon points="0,300 0,220 90,180 170,225 260,195 360,235 470,200 580,240 680,205 790,230 880,185 960,215 1000,200 1000,300" fill="#6f7bd1"/>
   <polygon points="0,300 0,250 120,215 230,260 340,210 450,285 560,235 660,265 770,212 880,260 1000,235 1000,300" fill="#26348f"/>
   <text class="surge" x="500" y="130" font-family="'Courier New', Courier, monospace" font-size="64" font-weight="bold" fill="#f5c542" text-anchor="middle">GENIVAL DA HORA</text>
-  <text class="surge" style="animation-delay: 1s; animation-fill-mode: backwards" x="500" y="172" font-family="'Courier New', Courier, monospace" font-size="22" font-weight="bold" fill="#f2f0ea" text-anchor="middle">Estudante de Ciências da Computação · CESAR School</text>
+  <text class="surge" style="animation-delay: 1s; animation-fill-mode: backwards" x="500" y="172" font-family="'Courier New', Courier, monospace" font-size="22" font-weight="bold" fill="#f2f0ea" text-anchor="middle">Estudante de Ciência da Computação · CESAR School</text>
   <rect x="412" y="246" width="176" height="24" rx="4" fill="#0a0f2c" stroke="#f2f0ea" stroke-width="2"/>
   <text class="pisca" x="500" y="263" font-family="'Courier New', Courier, monospace" font-size="16" font-weight="bold" fill="#f5c542" text-anchor="middle">PRESSIONE START</text>
 </svg>
