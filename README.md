@@ -68,17 +68,6 @@ Saudações, viajante! Sou Genival da Hora. Minha jornada na Ciência da Computa
 ## Extras
 
 <details>
-  <summary><b>🎮 Jogos que marcaram minha jornada</b></summary>
-  <br>
-
-  Os jogos retrô de aventura e RPG são os meus favoritos:
-
-  - **Aventura:** a saga *The Legend of Zelda*.
-  - **RPG:** a saga *Final Fantasy*.
-  - **O que mais me encanta:** a arte, a música e a animação.
-</details>
-
-<details>
   <summary><b>🤝 Bora trocar ideia?</b></summary>
   <br>
 
@@ -86,6 +75,26 @@ Saudações, viajante! Sou Genival da Hora. Minha jornada na Ciência da Computa
 
   <a href="https://github.com/GenivalHora"><img src="https://img.shields.io/badge/GitHub-GenivalHora-181717?style=for-the-badge&logo=github&logoColor=white" alt="Perfil de Genival da Hora no GitHub"></a>
   <a href="https://www.linkedin.com/in/genival-hora"><img src="https://img.shields.io/badge/LinkedIn-genival--hora-0A66C2?style=for-the-badge" alt="Perfil de Genival da Hora no LinkedIn"></a>
+</details>
+
+<details>
+  <summary><img src="assets/bau.svg" width="60" alt="Baú do tesouro trancado. Clique para abrir."> <b>Baú trancado</b></summary>
+  <br>
+
+  Você encontrou os tesouros da minha jornada!
+
+  **🗺️ Jogos que marcaram minha jornada**
+
+  Os jogos retrô de aventura e RPG são os meus favoritos:
+
+  - 🗡️ **Aventura:** a saga *The Legend of Zelda*.
+  - ⚔️ **RPG:** a saga *Final Fantasy*.
+  - ✨ **O que mais me encanta:** a arte, a música e a animação.
+
+  **💎 Mais segredos**
+
+  - 🎵 **Trilha favorita:** *Sanctuary*, de *Kingdom Hearts II*. Na versão japonesa original, a faixa equivalente é *Passion*, da mesma artista.
+  - 🎮 **Jornada Pokémon:** zerei vários jogos da série, do Game Boy ao 3DS: todos os que tive a oportunidade de jogar.
 </details>
 
 <div align="right"><a href="#topo">▲ voltar ao topo</a></div>
